@@ -240,6 +240,7 @@ input:focus, textarea:focus { outline: 2px solid var(--light); outline-offset: 0
 .prose a:hover { color: #fff; }
 .prose img { display: inline-block; vertical-align: top; height: auto; border-radius: 10px; }
 .prose p > img:only-child { display: block; margin: 8px auto; border: 1px solid var(--line); }
+.prose .cover { width: 100%; }
 .prose img[src$=".svg"] { background: #12121b; padding: 14px; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
 .prose blockquote { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 16px 20px; color: var(--text); }

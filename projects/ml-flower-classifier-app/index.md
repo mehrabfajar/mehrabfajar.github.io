@@ -1,5 +1,6 @@
 # Machine Learning Driven Android Application for Flower Identification
 
+An Android app that identifies flowers from the camera or the photo gallery, without an internet connection.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
@@ -9,108 +10,44 @@
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)
 ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FFCA28?style=flat&logo=tensorflow&logoColor=black)
 
-
-
-## Project Summary
-
-This project is a machine learning-based Android application designed for real-time flower species identification from images captured using a camera or selected from the gallery. Two different datasets were used to train and evaluate the model, and a comparative analysis was performed to assess performance differences across datasets.
-A deep learning model was trained using TensorFlow in Google Colab and optimized for mobile deployment using TensorFlow Lite. The trained model was integrated into an Android application to enable offline inference and fast predictions on mobile devices. The system demonstrates the full pipeline of dataset preparation, comparative model training, evaluation, optimization, and mobile deployment for practical image classification use cases.
+![Flower identification app](home.jpg){: .cover}
 
 ---
 
-## Objectives
+## The Problem
 
-- Design and train robust deep learning models for fine-grained flower species recognition  
-- Analyze and compare model performance across two different datasets to evaluate generalization capability  
-- Develop an efficient pipeline for deploying trained models on resource-constrained mobile devices  
-- Enable fully offline, real-time image inference on Android without cloud dependency  
-- Demonstrate practical deployment of deep learning models in real-world mobile environments  
+Many flower species look alike, and a phone in the field often has no connection to a cloud service. The goal was to recognise the species directly on the device, and to compare how the model performs on two different datasets.
 
 ---
 
-## Methodology
+## What I Built
 
-### 1. Dataset Preparation
-- Used Oxford Flower Dataset + custom dataset  
-- Image preprocessing: resizing, normalization, augmentation  
-
-### 2. Model Development
-- CNN-based Sequential model using TensorFlow  
-- Feature extraction and classification layers  
-- Trained on multiple flower categories using Google Colab  
-
-### 3. Training & Evaluation
-- Model trained using TensorFlow/Keras  
-- Evaluated using accuracy and loss metrics  
-
-### 4. Mobile Deployment
-- Converted model to TensorFlow Lite (TFLite)  
-- Integrated into Android Studio project  
-- Enabled offline real-time prediction  
+- A deep learning model that recognises flower species
+- A comparison of the model on the Oxford Flower Dataset and a custom dataset
+- An Android app that classifies photos from the camera or gallery, fully offline
 
 ---
 
-## Features
+## How It Works
 
-- Real-time flower detection via camera  
-- Gallery image classification  
-- Offline mobile inference  
-- Lightweight optimized model  
-
----
-
-## Technologies Used
-
-- Python  
-- Google Colab  
-- TensorFlow / Keras  
-- TensorFlow Lite  
-- OpenCV  
-- Android Studio  
-- Machine Learning  
-- Image Classification  
+1. **Prepare the data:** images are resized, normalised and augmented.
+2. **Train the model:** a convolutional network is trained with TensorFlow and Keras in Google Colab.
+3. **Evaluate:** accuracy and loss are compared across the two datasets.
+4. **Deploy:** the model is converted to TensorFlow Lite and added to the app in Android Studio.
 
 ---
 
 ## Results
 
-- Successfully deployed ML model on Android device  
-- Real-time prediction with low latency  
-- Robust performance on unseen images  
+The trained model runs inside the Android app and identifies flowers in real time, without a cloud service.
 
 ---
 
-## Future Work
+## Limits and Next Steps
 
-This type of implementation can be extended beyond flower classification to other real-world offline computer vision applications where internet connectivity is limited or unavailable.
+The source code, model settings and parts of the dataset are not public, because the project was done for educational and research purposes at the University of Education, Lahore, Pakistan.
 
-Potential extensions include:
-
-- Offline plant disease detection systems for agriculture support  
-- Wildlife species identification for field researchers and hikers  
-- Medical image classification tools for low-resource healthcare environments    
-- Smart mobile assistants for real-time visual understanding in remote areas  
-
-Further improvements can also include:
-- Optimizing models for even lower power consumption on mobile devices  
-- Expanding to multi-task learning (classification + detection)  
-- Integrating lightweight on-device learning for personalization  
-
----
-
-## Conclusion
-
-This project demonstrates the integration of deep learning and mobile development to create a practical AI-based solution for real-time flower identification. It highlights the potential of deploying machine learning models directly on mobile devices using TensorFlow Lite.
-
----
-
-## Confidentiality Note
-
-The source code, full implementation details, and certain model configuration parameters have been intentionally omitted from this repository due to academic and institutional confidentiality requirements.
-
-Additionally, parts of the dataset and experimental configurations used during model training are not publicly shared, as they were used strictly for educational and research purposes under the University of Education, Lahore, Pakistan.
-
-This repository provides a structured overview of the project workflow, methodology, and outcomes without exposing sensitive implementation-level details.
+The same approach could support offline plant disease detection, wildlife identification or visual assistants in remote areas. The app itself could be improved with lower power use and with detection as well as classification.
 
 ---
 

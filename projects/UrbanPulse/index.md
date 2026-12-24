@@ -3,7 +3,7 @@
 
 <img src="https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Flask-API-black?logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-Containerization-blue?logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Docker%20Compose-Orchestration-blue?logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/REST-Architecture-green" /> <img src="https://img.shields.io/badge/SOA-4--Layer-orange" /> <img src="https://img.shields.io/badge/Telegram-Bot-blue?logo=telegram&logoColor=white" />  <img src="https://img.shields.io/badge/Ticketmaster-Events-purple" /> <img src="https://img.shields.io/badge/OpenWeatherMap-Weather-orange" />  <img src="https://img.shields.io/badge/OpenRouteService-Mapping-green" />
 
-
+![UrbanPulse](urbanpulse.png){: .cover}
 
 **Team Members:** Lewis Ndambiri, Mehrab Fajar  
 **Track:** 2 Process-Centric Services   

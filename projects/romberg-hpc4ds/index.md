@@ -5,6 +5,8 @@
 [![MPI](https://img.shields.io/badge/MPI-MPICH%203.2-green.svg)](https://www.mpich.org/)
 [![OpenMP](https://img.shields.io/badge/OpenMP-Hybrid-orange.svg)](https://www.openmp.org/)
 
+![High-performance computing cluster](hpc.jpg){: .cover}
+
 > **High-performance parallel implementation of Romberg numerical integration using MPI and hybrid MPI+OpenMP strategies**
 
 Developed as part of the **High Performance Computing for Data Science (HPC4DS)** course at the **University of Trento** (2025-2026).
@@ -196,7 +198,7 @@ romberg-hpc4ds/
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/lewisndambiri.io/romberg-hpc4ds.git
+git clone https://github.com/lewisndambiri/romberg-hpc4ds.git
 cd romberg-hpc4ds
 ```
 
