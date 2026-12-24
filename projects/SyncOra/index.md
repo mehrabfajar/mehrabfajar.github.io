@@ -10,8 +10,6 @@ SyncOra lets a group of people find a time that works for everyone, without the 
 ![Tailwind](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss)
 ![AI Assisted](https://img.shields.io/badge/AI-Assisted-8A2BE2?logo=anthropic)
 
-[View the project and setup steps on GitHub](https://github.com/mehrabfajar/SyncOra)
-
 ![SyncOra home page](home.png){: .cover}
 
 ---
@@ -76,3 +74,10 @@ The frontend uses five API endpoints:
 ## Limits and Next Steps
 
 The app runs locally for now. The next steps are a public version, email invites, time zones, shorter or longer slots, automatic closing of votes, and calendar export.
+
+---
+
+## Project Details
+
+**Author:** Mehrab Fajar  
+**GitHub Repository:** [SyncOra](https://github.com/mehrabfajar/SyncOra)

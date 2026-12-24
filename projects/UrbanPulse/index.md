@@ -5,7 +5,6 @@
 
 ![UrbanPulse](urbanpulse.png){: .cover}
 
-**Team Members:** Lewis Ndambiri, Mehrab Fajar  
 **Track:** 2 Process-Centric Services   
 **User Interface:** Telegram Bot
 
@@ -254,7 +253,9 @@ UrbanPulse successfully demonstrates a production-grade SOA implementation with 
 
 ---
 
-**GitHub Repository:**  [Github](https://github.com/lewisndambiri/UrbanPulse)
+## Project Details
 
+**Authors:** Lewis Ndambiri, Mehrab Fajar  
+**GitHub Repository:** [UrbanPulse](https://github.com/lewisndambiri/UrbanPulse)  
 **Live Demo:** Available via Telegram @EventPlanner  
 **Documentation:** Complete API documentation in `/docs`

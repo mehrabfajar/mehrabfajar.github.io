@@ -51,4 +51,9 @@ The same approach could support offline plant disease detection, wildlife identi
 
 ---
 
+## Project Details
+
+**Author:** Mehrab Fajar  
+**GitHub Repository:** Not public
+
 **All rights reserved © University of Education, Lahore, Pakistan.**

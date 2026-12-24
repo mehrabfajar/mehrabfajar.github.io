@@ -11,8 +11,6 @@
 
 Developed as part of the **High Performance Computing for Data Science (HPC4DS)** course at the **University of Trento** (2025-2026).
 
-**Authors:** Lewis Ndambiri & Mehrab Fajar
-
 ---
 
 ## Table of Contents
@@ -447,16 +445,8 @@ This project is licensed under the **MIT License** - see the LICENSE file for de
 
 ---
 
-## Contact
+## Project Details
 
-**Authors:**
-- **Lewis Ndambiri** - [GitHub](https://github.com/lewisndambiri)
-- **Mehrab Fajar** - [GitHub](https://github.com/mehrabfajar)
-
-**Course Instructor:**
-- **Prof. Sandro Fiore** - [University of Trento](https://webapps.unitn.it/du/en/Persona/PER0228723/Curriculum)
-
----
-
-
-**Made at University of Trento**
+**Authors:** Lewis Ndambiri, Mehrab Fajar  
+**GitHub Repository:** [Parallel Romberg Integration](https://github.com/lewisndambiri/romberg-hpc4ds)  
+**Course Instructor:** [Prof. Sandro Fiore](https://webapps.unitn.it/du/en/Persona/PER0228723/Curriculum)

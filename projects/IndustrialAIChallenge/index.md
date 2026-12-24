@@ -101,3 +101,10 @@ The project ended as a prototype. The next steps would be live ERP or MES data, 
 
 - [Industrial AI Challenge - Trentino Innovation](https://www.trentinoinnovation.eu/innova/strumenti-per-innovazione/ai-challenge/)
 - [Certificate of Attendance](certificate.jpg)
+
+---
+
+## Project Details
+
+**Authors:** Team 3, Industrial AI Challenge 2025  
+**GitHub Repository:** Not public, because the project data is confidential

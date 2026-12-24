@@ -11,8 +11,6 @@ MachineAware AI is a local research prototype of a troubleshooting assistant for
 
 ![Python](https://img.shields.io/badge/Python-3776AB) ![RAG](https://img.shields.io/badge/RAG-4F46E5) ![FAISS](https://img.shields.io/badge/FAISS-0467DF) ![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-F3BF3A) ![Ollama](https://img.shields.io/badge/Ollama-111111) ![Qwen2.5 1.5B](https://img.shields.io/badge/Qwen2.5_1.5B-6C63FF) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B) ![SQLite](https://img.shields.io/badge/SQLite-003B57)
 
-[View the project on GitHub](https://github.com/mehrabfajar/MachineAware-AI)
-
 ![MachineAware AI conversational interface](assistant-conversation.png){: .cover}
 
 ---
@@ -93,3 +91,10 @@ The machine context helped most when several signals were involved. It also made
 The prototype only gives advice. It is not connected to a PLC or a real machine, and a person has to verify every answer. The data is synthetic and the test set is small.
 
 The next steps would be real technical manuals, read-only PLC or OPC-UA data, better uncertainty estimates, and validation in a real industrial environment.
+
+---
+
+## Project Details
+
+**Author:** Mehrab Fajar  
+**GitHub Repository:** [MachineAware AI](https://github.com/mehrabfajar/MachineAware-AI)

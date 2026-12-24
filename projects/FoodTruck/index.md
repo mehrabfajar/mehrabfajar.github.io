@@ -78,3 +78,10 @@ With limited trucks, the best plan needs three more of them. It sells slightly m
 The data comes from a game, and all demand is known in advance. Each customer location goes to a single truck, so a group cannot split between two trucks.
 
 The next steps would be uncertain demand, customers who can switch trucks when one sells out, and real travel distances.
+
+---
+
+## Project Details
+
+**Authors:** Lewis Ndambiri, Mehrab Fajar  
+**GitHub Repository:** Not public

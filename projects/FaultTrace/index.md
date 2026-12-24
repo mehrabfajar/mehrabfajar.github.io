@@ -6,8 +6,6 @@ FaultTrace is a small research prototype. It tests whether PLC logic, machine si
 
 ![Python](https://img.shields.io/badge/Python-3776AB) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B) ![PLC logic](https://img.shields.io/badge/PLC_logic-555555) ![Rule-based scoring](https://img.shields.io/badge/Rule--based_scoring-555555)
 
-[View the project on GitHub](https://github.com/mehrabfajar/FaultTrace)
-
 ![Control cabinet with one traced cable](/assets/projects/faulttrace.jpg){: .cover}
 
 ---
@@ -92,3 +90,10 @@ The PLC rules made the difference. Six simple cases are too few to say how the m
 The machine, rules and scenarios are synthetic. There is no connection to a real PLC, no uncertainty estimate, and no case with several faults at once.
 
 The next steps would be real IEC 61131-3 programs, larger dependency graphs, longer event histories, uncertainty estimates, and tests with operators.
+
+---
+
+## Project Details
+
+**Author:** Mehrab Fajar  
+**GitHub Repository:** [FaultTrace](https://github.com/mehrabfajar/FaultTrace)
