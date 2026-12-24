@@ -1,4 +1,4 @@
-# 🚀 Parallel Romberg Integration: HPC Implementation
+# Parallel Romberg Integration: HPC Implementation
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Language: C](https://img.shields.io/badge/Language-C-blue.svg)](https://en.wikipedia.org/wiki/C_(programming_language))
@@ -13,7 +13,7 @@ Developed as part of the **High Performance Computing for Data Science (HPC4DS)*
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Key Features](#key-features)
@@ -32,7 +32,7 @@ Developed as part of the **High Performance Computing for Data Science (HPC4DS)*
 
 ---
 
-## 🎯 Overview
+## Overview
 
 This project implements **parallel Romberg integration**, a sophisticated numerical method combining the trapezoidal rule with Richardson extrapolation. We developed three implementations:
 
@@ -44,7 +44,7 @@ The implementations were tested on the **University of Trento HPC cluster** (6,0
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 -  **Production-grade implementation** with proper error handling and timing
 -  **Multiple parallelization strategies** (MPI, Hybrid MPI+OpenMP)
@@ -56,7 +56,7 @@ The implementations were tested on the **University of Trento HPC cluster** (6,0
 
 ---
 
-## 🏆 Performance Highlights
+## Performance Highlights
 
 ### Strong Scaling (Fixed Problem Size)
 
@@ -68,14 +68,14 @@ The implementations were tested on the **University of Trento HPC cluster** (6,0
 
 ### Key Findings
 
-- 🎯 **Near-perfect linear scaling** up to 32 cores for medium-sized problems
-- 🚀 **Super-linear speedup** observed due to improved cache utilization
-- ⚠️ **Communication overhead** dominates beyond 64 cores for large problems
-- 📊 **Hybrid MPI+OpenMP** underperformed pure MPI for this algorithm class
+- **Near-perfect linear scaling** up to 32 cores for medium-sized problems
+- **Super-linear speedup** observed due to improved cache utilization
+- **Communication overhead** dominates beyond 64 cores for large problems
+- **Hybrid MPI+OpenMP** underperformed pure MPI for this algorithm class
 
 ---
 
-## 📚 Algorithm Background
+## Algorithm Background
 
 ### What is Romberg Integration?
 
@@ -103,9 +103,9 @@ To simulate expensive HPC workloads (PDE solvers, physics simulations), each fun
 
 ---
 
-## 🔧 Implementation Strategies
+## Implementation Strategies
 
-### 1️⃣ Pure MPI (Distributed Memory)
+### 1. Pure MPI (Distributed Memory)
 
 **Parallelization approach:**
 - **Domain decomposition:** Distribute trapezoidal subintervals across processes
@@ -125,7 +125,7 @@ int local_n = base + (my_rank < remainder);
 - Eliminates unnecessary communication overhead
 - Other processes remain idle during extrapolation (acceptable given fast sequential computation)
 
-### 2️⃣ Hybrid MPI+OpenMP
+### 2. Hybrid MPI+OpenMP
 
 **Two-level parallelism:**
 - **MPI:** Distributes subintervals across nodes (coarse-grained parallelism)
@@ -146,13 +146,13 @@ for (int i = 1; i < local_n; i++) {
 **Finding:** Pure MPI outperformed hybrid for this algorithm due to thread management overhead and NUMA effects.
 
 ---
-## 🔧 Project Archictecture
-![Romberg Integration Architecture](/projects/romberg-hpc4ds/project_arch.PNG)
+## Project Architecture
+![Romberg Integration Architecture](project_arch.PNG)
 
 ---
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 romberg-hpc4ds/
@@ -182,7 +182,7 @@ romberg-hpc4ds/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -219,7 +219,7 @@ mpiexec -n 4 ./romberg_mpi 10  # Run MPI with 4 processes
 
 ---
 
-## 🧪 Running Experiments
+## Running Experiments
 
 ### Local Testing (Single Machine)
 
@@ -267,7 +267,7 @@ qstat -u $USER
 
 ---
 
-## 📊 Results Visualization
+## Results Visualization
 
 ### Generate Performance Plots
 
@@ -290,12 +290,12 @@ Plots are saved to `results/*.png` with CSV data exported for further analysis.
 
 ---
 
-## 📈 Performance Analysis
+## Performance Analysis
 
 ### Strong Scaling Results
 
-![Strong Scaling L16 vs L20](/projects/romberg-hpc4ds/strong_speedup_L16_vs_L20.png)
-![Strong Efficiency L16 vs L20](/projects/romberg-hpc4ds/strong_efficiency_L16_vs_L20.png)
+![Strong Scaling L16 vs L20](strong_speedup_L16_vs_L20.png)
+![Strong Efficiency L16 vs L20](strong_efficiency_L16_vs_L20.png)
 
 #### Level 16 (65,536 intervals)
 
@@ -326,7 +326,7 @@ Plots are saved to `results/*.png` with CSV data exported for further analysis.
 
 ### Weak Scaling Results
 
-![Weak Scaling](/projects/romberg-hpc4ds/weak_efficiency.png)
+![Weak Scaling](weak_efficiency.png)
 
 | Cores | Level | Intervals | Time (s) | Efficiency |
 |-------|-------|-----------|----------|------------|
@@ -340,7 +340,7 @@ Plots are saved to `results/*.png` with CSV data exported for further analysis.
 
 ### Placement Strategy Impact
 
-![Placement Comparison](/projects/romberg-hpc4ds/placement_comparison.png)
+![Placement Comparison](placement_comparison.png)
 
 **Configuration:** p=4, Level 20
 
@@ -355,7 +355,7 @@ Plots are saved to `results/*.png` with CSV data exported for further analysis.
 
 ### Hybrid MPI+OpenMP Results
 
-![Hybrid Scaling](/projects/romberg-hpc4ds/hybrid_scaling_combined.png)
+![Hybrid Scaling](hybrid_scaling_combined.png)
 
 | Total Cores | MPI Ranks | OMP Threads | Time (s) | Speedup | Efficiency |
 |-------------|-----------|-------------|----------|---------|------------|
@@ -367,7 +367,7 @@ Plots are saved to `results/*.png` with CSV data exported for further analysis.
 
 ### Amdahl's Law Analysis
 
-![Amdahl Fit](/projects/romberg-hpc4ds/amdahl_fit.png)
+![Amdahl Fit](amdahl_fit.png)
 
 Empirical fitting to Level 20 data estimates **serial fraction f ≈ 4.8%**, yielding:
 
@@ -379,7 +379,7 @@ Observed speedup at p=32 (21.7×) slightly exceeds this due to cache effects. Pe
 
 ---
 
-## 🔬 Technical Details
+## Technical Details
 
 ### Computational Complexity
 
@@ -413,7 +413,7 @@ local_n = base + (my_rank < remainder ? 1 : 0);
 
 ---
 
-## 🛠️ Future Work
+## Future Work
 
 Potential improvements and extensions:
 
@@ -426,7 +426,7 @@ Potential improvements and extensions:
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 This project was developed as part of the **HPC4DS course (2025-2026)** at the **University of Trento**, taught by **Prof. Sandro Fiore**.
 
@@ -439,13 +439,13 @@ This project was developed as part of the **HPC4DS course (2025-2026)** at the *
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** - see the LICENSE file for details.
 
 ---
 
-## 📧 Contact
+## Contact
 
 **Authors:**
 - **Lewis Ndambiri** - [GitHub](https://github.com/lewisndambiri)
@@ -457,4 +457,4 @@ This project is licensed under the **MIT License** - see the LICENSE file for de
 ---
 
 
-**Made with ❤️ at University of Trento**
+**Made at University of Trento**

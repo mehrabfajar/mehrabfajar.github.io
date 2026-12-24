@@ -1,0 +1,13 @@
+title: Mehrab Fajar
+description: Industrial engineering, applied AI and digital transformation projects.
+url: https://mehrabfajar.github.io
+markdown: kramdown
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+defaults:
+  - scope:
+      path: projects
+    values:
+      layout: default

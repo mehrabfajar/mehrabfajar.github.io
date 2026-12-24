@@ -42,7 +42,6 @@ A deep learning model was trained using TensorFlow in Google Colab and optimized
 ### 3. Training & Evaluation
 - Model trained using TensorFlow/Keras  
 - Evaluated using accuracy and loss metrics  
-- Achieved up to **97% accuracy**  
 
 ### 4. Mobile Deployment
 - Converted model to TensorFlow Lite (TFLite)  
@@ -53,11 +52,10 @@ A deep learning model was trained using TensorFlow in Google Colab and optimized
 
 ## Features
 
-- 🌸 Real-time flower detection via camera  
-- 📷 Gallery image classification  
-- 📱 Offline mobile inference  
-- ⚡ Lightweight optimized model  
-- 🎯 High accuracy predictions  
+- Real-time flower detection via camera  
+- Gallery image classification  
+- Offline mobile inference  
+- Lightweight optimized model  
 
 ---
 
@@ -76,7 +74,6 @@ A deep learning model was trained using TensorFlow in Google Colab and optimized
 
 ## Results
 
-- Achieved **97% classification accuracy**  
 - Successfully deployed ML model on Android device  
 - Real-time prediction with low latency  
 - Robust performance on unseen images  

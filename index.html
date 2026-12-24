@@ -1,570 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mehrab Fajar - Data Science & AI for Competitive Manufacturing</title>
-  <meta name="description" content="Building intelligent solutions at the intersection of innovation, operations, and technology." />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehrab Fajar</title>
+<meta name="description" content="Mehrab Fajar connects industrial engineering, data and digital technology to improve how systems and teams work.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
-  <div class="orb orb-3"></div>
-
-  <!-- SIDE SOCIAL RAIL -->
-  <div class="social-rail">
-    <a href="https://linkedin.com/in/mehrabfajar" target="_blank" aria-label="LinkedIn">
-      <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-    </a>
-    <a href="https://github.com/mehrabfajar" target="_blank" aria-label="GitHub">
-      <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-    </a>
-  </div>
-
-  <!-- NAV -->
-  <nav>
-    <a href="/" class="nav-logo">mehrabfajar</a>
-    <ul class="nav-links">
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#techstack">Stack</a></li>
-      <li><a href="#philosophy">Approach</a></li>
-      <li><a href="#education">Education</a></li>
-    </ul>
+<header class="top" id="menu">
+  <a class="name" href="#top">Mehrab Fajar</a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="links"><span class="sr">Menu</span><i></i></button>
+  <nav id="links" aria-label="Main">
+    <a href="#thesis">Thesis</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a>
   </nav>
+  <div class="out"><a href="https://www.linkedin.com/in/mehrabfajar/" aria-label="LinkedIn"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.500H3.400V21h3.100V8.500ZM5 3a1.800 1.800 0 1 0 0 3.600A1.800 1.800 0 0 0 5 3Zm16 10.800c0-3.800-2-5.600-4.800-5.600-2.200 0-3.200 1.200-3.700 2V8.500H9.400V21h3.100v-6.200c0-1.600.300-3.200 2.300-3.200s2 1.900 2 3.300V21H21v-7.200Z"/></svg></a><a href="https://github.com/mehrabfajar" aria-label="GitHub"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="button" href="#contact">Contact</a></div>
+</header>
 
-  <main>
+<main>
+<section class="band hero" id="top">
+  <div>
+    <p class="eyebrow">Industrial Engineering &amp; Applied AI</p>
+    <h1>Smarter, more <em>sustainable</em> operations.</h1>
+    <p class="lead">Hi, I’m Mehrab. I look at how work really flows, then use data, optimisation and AI to help people and systems do it better.</p>
+    <div class="links"><a class="button main" href="#projects">See my work</a><a class="button" href="#contact">Get in touch</a></div>
+    <p class="open-to">Open to opportunities where innovation, operations, and technology intersect.</p>
+  </div>
+  <div class="loop" id="loop" role="group" aria-label="How I work: engineering, technology, AI and sustainability in one improvement loop">
+    <svg class="ring" viewBox="0 0 560 560" aria-hidden="true">
+      <defs><radialGradient id="glow"><stop offset="0" stop-color="#c71585" stop-opacity=".26"/><stop offset="1" stop-color="#c71585" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="280" cy="280" r="215" fill="url(#glow)" stroke="none"/>
+      <circle class="track" cx="280" cy="280" r="196"/>
+      <circle class="arc" id="arc" cx="280" cy="280" r="196" pathLength="100"/>
+      <g class="contour" transform="rotate(-24 296 288)"><ellipse cx="280" cy="280" rx="142" ry="104"/><ellipse cx="285" cy="282" rx="114" ry="81"/><ellipse cx="290" cy="285" rx="86" ry="59"/><ellipse cx="294" cy="287" rx="58" ry="38"/><ellipse cx="297" cy="289" rx="30" ry="18"/></g>
+      <path class="ghost" d="M176 214 232 330 262 252 286 306 297 289"/>
+      <path class="path" id="path" pathLength="100" d="M176 214 232 330 262 252 286 306 297 289"/>
+      <g id="dots"><circle cx="176" cy="214" r="5"/><circle cx="232" cy="330" r="5"/><circle cx="262" cy="252" r="5"/><circle cx="286" cy="306" r="5"/></g>
+      <circle class="best" cx="297" cy="289" r="8"/>
+      <circle class="runner" id="runner" r="7"/>
+    </svg>
+        <button type="button" class="node n0" data-step="0"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.2 2.2m8.4 8.4 2.2 2.2m0-12.8-2.2 2.2m-8.4 8.4-2.2 2.2"/></svg></span><span><b>Engineering</b><small>Understand the process</small></span></button>
+        <button type="button" class="node n1" data-step="1"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8m-4-4v4M7 12l3-3 3 2 4-4"/></svg></span><span><b>Technology</b><small>Connect the data</small></span></button>
+        <button type="button" class="node n2" data-step="2"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="7" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="12" cy="12" r="2.4"/><circle cx="19" cy="7" r="2"/><circle cx="19" cy="17" r="2"/><path d="m6.8 8 3.2 2.6M6.8 16l3.2-2.6M17.2 8 14 10.6m3.2 5.4L14 13.4"/></svg></span><span><b>AI</b><small>Support the decision</small></span></button>
+        <button type="button" class="node n3" data-step="3"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-13 14m-2 1c2-5 5-8 9-10"/></svg></span><span><b>Sustainability</b><small>Use less, waste less</small></span></button>
+    <p class="caption" id="caption" aria-live="off">Every round moves closer to the best solution.</p>
+  </div>
+</section>
 
-    <!-- ── HERO ── -->
-    <section id="hero">
-      <div class="hero-layout">
-        <div class="hero-left">
-          <p class="hero-eyebrow">Data Science &amp; AI · Competitive Manufacturing</p>
-          <h1 class="hero-name">Mehrab<br/><span>Fajar</span></h1>
-          <div class="hero-typing-wrap">
-            <span class="typed-label" id="typed-text"></span><span class="hero-cursor"></span>
-          </div>
-          <p class="hero-bio">
-            I build smart systems that solve practical challenges, improve operational efficiency,
-            and create meaningful impact.
-          </p>
-          <div class="tags">
-            <span class="tag">Data Science &amp; AI</span>
-            <span class="tag">Computer Vision</span>
-            <span class="tag">Agile Project Management</span>
-            <span class="tag">Lean Operations</span>
-          </div>
-          <div class="cta-row">
-            <a href="assets/fajar_mehrab_resume.pdf" class="btn btn-primary" target="_blank">↓ Resume</a>
-            <a href="https://linkedin.com/in/mehrabfajar" class="btn btn-ghost" target="_blank">LinkedIn</a>
-            <a href="https://github.com/mehrabfajar" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-          <p class="status-dot">Open to opportunities where innovation, operations, and technology intersect.</p>
-        </div>
+<section class="band" id="thesis">
+  <div class="card thesis">
+    <div class="intro">
+      <header><img class="logo" src="assets/logos/blm-group.svg" alt="BLM Group logo" width="56" height="56"><p>Master’s thesis and internship<br>BLM Group, Italy, 2026</p></header>
+      <h2>From machine cameras to operator activity</h2>
+      <p>The cameras never stop, but nobody can watch them all day. I built an application that turns live video into a clear record of when operators step in at laser cutting machines. Recurring patterns can then show where manual work could be improved.</p>
+      <p>Then I explored a harder question. Is the operator just nearby, or working on the machine?</p>
+      <ul class="chips"><li>Python</li><li>FastAPI</li><li>YOLO</li><li>OpenCV</li><li>Pose estimation</li></ul>
+    </div>
+    <figure class="scene">
+      <svg id="scene" class="working" viewBox="0 0 560 356" role="img" aria-label="Illustration: an operator walks up to a machine, stands beside it, then reaches towards the cutting head. The presence bar fills while the operator is there. The activity bar fills only while the operator works on the machine.">
+        <path class="floor" d="M16 240h528"/>
+        <path class="body" d="M40 78q0-10 10-10h214q10 0 10 10v162H40z"/><path class="glass" d="M60 92h194v88H60z"/><path class="tube" d="M60 158h194"/><path class="head" d="M214 92h26v30l-9 14h-8l-9-14z"/><path class="spark" d="M227 140v14"/>
+        <path class="corner part" d="M200 98V84h14M240 84h14v14M254 132v14h-14M214 146h-14v-14"/>
+        <g id="operator">
+          <path class="man" d="M382 116q18-10 36 0l8 62-8 60h-14l-4-50-4 50h-14l-8-60z"/><circle class="man" cx="400" cy="82" r="18"/><path class="arm" d="M418 122l16 34-4 30"/><path class="arm" data-arm d="M384 122 338 138 286 126"/>
+          <g class="pose"><path d="M400 88v30M384 122h34M418 122l16 34-4 30M388 180h24M388 180l0 30-2 26M412 180l0 30 2 26M400 118v62"/><path data-arm d="M384 122 338 138 286 126"/><circle cx="400" cy="84" r="4"/><circle cx="384" cy="122" r="4"/><circle cx="418" cy="122" r="4"/><circle id="elbow" cx="338" cy="138" r="4"/><circle cx="434" cy="156" r="4"/><circle cx="430" cy="186" r="4"/><circle cx="388" cy="180" r="4"/><circle cx="412" cy="180" r="4"/><circle cx="388" cy="210" r="4"/><circle cx="412" cy="210" r="4"/></g>
+          <path class="reach" d="M286 126 244 124"/><circle class="hand" id="hand" cx="286" cy="126" r="7"/>
+          <path class="corner" id="box" d="M272 72V54h18M438 54h18v18M456 226v18h-18M290 244h-18v-18"/>
+          <g class="tag" id="tag" transform="translate(272 26)"><path d="M0 0h78v23H0z"/><text x="8" y="16.500" id="state">Working</text></g>
+        </g>
+        <text class="lbl" x="16" y="272"><tspan>Presence</tspan> is anyone at the machine?</text><path class="lane" d="M21 287h518"/><path class="run" id="runs" d="M130 287h312"/>
+        <text class="lbl" x="16" y="320"><tspan>Activity</tspan> are they working on it?</text><path class="lane" d="M21 335h518"/><path class="act" id="acts" d="M244 335h125"/>
+        <path class="now" id="now" d="M369 279v16M369 327v16"/>
+      </svg>
+      <figcaption>Illustration, not company footage</figcaption>
+    </figure>
+    <ol class="steps">
+      <li><div class="view tiles"><i></i><i></i><i class=hit></i><i></i><i></i><i></i><i></i><i class=hit></i><i></i><i></i><i></i></div><h3>Watch</h3><p>11 camera views on three machines</p></li>
+      <li><div class="view"><svg viewBox="0 0 120 70" aria-hidden="true"><path class="dim" d="M14 24h46v32H14zM22 32h20v14H22z"/><circle cx="84" cy="25" r="6"/><path d="M74 56V42q0-8 10-8t10 8v14"/><path class="hot" d="M66 22v-8h8m20 0h8v8m0 32v8h-8m-20 0h-8v-8"/></svg></div><h3>Detect</h3><p>YOLO finds people in each frame</p></li>
+      <li><div class="view"><svg viewBox="0 0 120 70" aria-hidden="true"><path class="dim" d="M12 20h96M12 36h96M12 52h96"/><path class="bar" d="M26 20h30M62 36h38M18 52h22M74 52h16"/></svg></div><h3>Record</h3><p>Each visit becomes an event with a snapshot</p></li>
+      <li><div class="view"><svg viewBox="0 0 120 70" aria-hidden="true"><rect class="dim" x="14" y="16" width="52" height="38" rx="4"/><path d="M34 49V38q0-5 6-5t6 5v11"/><circle cx="40" cy="27" r="4"/><circle class="hot" cx="90" cy="35" r="14"/><path class="hot" d="m83 35 5 5 9-10"/></svg></div><h3>Review</h3><p>A person approves or corrects it</p></li>
+      <li><div class="view"><svg viewBox="0 0 120 70" aria-hidden="true"><path class="dim" d="M16 12v46h90"/><path class="dim wide" d="M30 58V44M46 58V36M62 58V42M78 58V28M94 58V20"/><path class="hot" d="m30 38 16-9 16 6 16-14 16-8"/></svg></div><h3>Analyze</h3><p>Recurring patterns point to manual work to improve</p></li>
+    </ol>
+    <dl class="facts">
+      <div><dt>97.04%</dt><dd>F1 score for detecting whether anyone was present, on 500 labelled frames</dd></div>
+      <div><dt>1,097</dt><dd>live events reviewed by hand</dd></div>
+      <div><dt>86</dt><dd>videos sampled for the test set, with sparks, low light and hidden people</dd></div>
+    </dl>
+  </div>
+</section>
 
-        <div class="hero-photo-wrap">
-          <div class="hero-avatar">
-            <img src="assets/mehrabfajar.png" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" alt="Mehrab Fajar">
-          </div>
-        </div>
+<section class="band" id="experience">
+  <h2>Experience</h2>
+  <ol class="timeline">
+    <li class="job">
+      <time>Mar 2026 – Aug 2026</time>
+      <article class="card">
+        <header><img class="logo" src="assets/logos/blm-group.svg" alt="BLM Group logo" width="56" height="56"><div><h3>Industrial AI &amp; Computer Vision Intern</h3><p>BLM Group, Levico Terme, Italy</p></div></header>
+        <ul class="points"><li>Built the <a href="#thesis">activity monitoring application</a> above and deployed it for testing on three laser cutting machines.</li><li>Added event logging, human review and analytics, then explored how operators interact with the machine.</li></ul>
+        <ul class="chips"><li>Computer vision</li><li>FastAPI</li><li>Industrial operations</li></ul>
+      </article>
+    </li>
+    <li class="job">
+      <time>Apr 2023 – Jul 2024</time>
+      <article class="card">
+        <header><img class="logo" src="assets/logos/godesign.webp" alt="GoDesign Technologies logo" width="56" height="56"><div><h3>Technical Team Lead</h3><p>GoDesign Technologies, Islamabad, Pakistan</p></div></header>
+        <ul class="points"><li>Led a team of seven, from task allocation to delivery.</li><li>Coordinated 90+ client projects, tracking progress and resolving bottlenecks.</li></ul>
+        <ul class="chips"><li>Team leadership</li><li>Delivery</li><li>Client communication</li></ul>
+      </article>
+    </li>
+    <li class="job">
+      <time>Nov 2021 – Feb 2022</time>
+      <article class="card">
+        <header><img class="logo" src="assets/logos/godesign.webp" alt="GoDesign Technologies logo" width="56" height="56"><div><h3>Project Manager</h3><p>GoDesign Technologies, Islamabad, Pakistan</p></div></header>
+        <ul class="points"><li>Managed 20+ IT projects, aligning requirements, timelines and deliverables between clients and technical teams.</li></ul>
+        <ul class="chips"><li>Project management</li><li>Requirements</li><li>Coordination</li></ul>
+      </article>
+    </li>
+    <li class="job">
+      <time>Nov 2020 – Sep 2024</time>
+      <article class="card">
+        <header><img class="logo" src="assets/logos/fiverr.svg" alt="Fiverr logo" width="56" height="56"><div><h3>Freelance Web Developer &amp; Project Manager</h3><p>Fiverr, remote</p></div></header>
+        <ul class="points"><li>Managed client projects from planning to delivery: requirements, scope, timelines, feedback and launch.</li><li>Built business and e-commerce websites for international clients.</li></ul>
+        <ul class="chips"><li>Project management</li><li>Web development</li><li>WordPress</li><li>E-commerce</li></ul>
+      </article>
+    </li>
+  </ol>
+</section>
+
+<section class="band" id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/machineaware.jpg" alt="3D scene of a machining cell beside a tablet showing connected data sources" loading="lazy"></div>
+      <div class="body">
+        <p class="kind"><span>Industrial AI</span><time>Jul – Aug 2026</time></p>
+        <h3>MachineAware AI</h3>
+        <p>A manual can list the causes of an alarm, but it does not know what is happening on the machine. This local assistant also uses the machine’s state and similar past incidents. On 24 synthetic scenarios its diagnostic score rose from 0.54 to 0.67, with slower responses.</p>
+        <ul class="chips"><li>Python</li><li>RAG</li><li>FAISS</li><li>Ollama</li><li>Streamlit</li></ul>
+        <div class="go"><a href="projects/MachineAwareAI/">Case study<span class="sr"> for MachineAware AI</span></a><a href="https://github.com/mehrabfajar/MachineAware-AI">Code<span class="sr"> for MachineAware AI</span></a></div>
       </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- ── PROJECTS ── -->
-    <section id="projects">
-      <p class="section-label reveal">Selected Work</p>
-      <h2 class="section-heading reveal">Projects</h2>
-      <p class="section-sub reveal">Research, engineering, and applied AI - built to solve real problems.</p>
-
-      <div class="skills-ticker-wrap reveal">
-        <div class="skills-ticker">
-          <span class="ticker-item">Python</span><span class="ticker-item">C</span>
-          <span class="ticker-item">Java</span><span class="ticker-item">Javascript</span>
-          <span class="ticker-item">TensorFlow</span><span class="ticker-item">OpenCV</span>
-          <span class="ticker-item">YOLO</span><span class="ticker-item">NumPy</span>
-          <span class="ticker-item">Pandas</span><span class="ticker-item">Matplotlib</span>
-          <span class="ticker-item">MATLAB</span><span class="ticker-item">Flask</span>
-          <span class="ticker-item">React</span><span class="ticker-item">FastAPI</span>
-          <span class="ticker-item">Postgres</span><span class="ticker-item">Miro</span>
-          <span class="ticker-item">Python</span><span class="ticker-item">C</span>
-          <span class="ticker-item">Java</span><span class="ticker-item">Javascript</span>
-          <span class="ticker-item">TensorFlow</span><span class="ticker-item">OpenCV</span>
-          <span class="ticker-item">YOLO</span><span class="ticker-item">NumPy</span>
-          <span class="ticker-item">Pandas</span><span class="ticker-item">Matplotlib</span>
-          <span class="ticker-item">MATLAB</span><span class="ticker-item">Flask</span>
-          <span class="ticker-item">React</span><span class="ticker-item">FastAPI</span>
-          <span class="ticker-item">Postgres</span><span class="ticker-item">Miro</span>
-          
-        </div>
+    </article>
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/fedrigoni.jpg" alt="Fedrigoni office building" loading="lazy"></div>
+      <div class="body">
+        <p class="kind"><span>Production planning</span><time>Sep – Dec 2025</time></p>
+        <h3>Predictive production planning</h3>
+        <p>An Industrial AI Challenge project with Fedrigoni on forecasting how much paper a slitting line can produce each day. I mapped the process and led the operational assessment. The team received an honourable mention. Results stay confidential.</p>
+        <ul class="chips"><li>BPMN</li><li>Python</li><li>Impact analysis</li></ul>
+        <div class="go"><a href="projects/IndustrialAIChallenge/">Case study<span class="sr"> for Predictive production planning</span></a></div>
       </div>
-
-      <div class="projects-grid">
-
-        <div class="project-card reveal">
-          <img class="project-img" src="projects/MachineAwareAI/machine-aware.png" alt="MachineAwareAI" />
-          <p class="project-num">01 - Industrial AI &amp; RAG</p>
-          <h3 class="project-name">MachineAware AI</h3>
-          <p class="project-desc">A context-aware industrial AI assistant that combines technical documentation, current machine state, and historical incidents to provide grounded troubleshooting support. Built with local RAG, FAISS, Qwen, Ollama, and human-validated case memory.</p>
-          <div class="project-actions">
-            <a href="projects/MachineAwareAI/" class="btn btn-ghost">Case Study →</a>
-            <a href="https://github.com/mehrabfajar/MachineAware-AI/" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <img class="project-img" src="projects/FaultTrace/faulttrace.png" alt="FaultTrace" />
-          <p class="project-num">02 - Industrial AI & Fault Diagnosis</p>
-          <h3 class="project-name">FaultTrace</h3>
-          <p class="project-desc">A compact research prototype for explainable root-cause diagnosis in PLC-controlled machinery. It combines HMI alarms, PLC dependency logic, current machine signals, and recent event evidence to rank likely fault causes and suggest the next diagnostic check.</p>
-          <div class="project-actions">
-            <a href="projects/FaultTrace/" class="btn btn-ghost">Case Study →</a>
-            <a href="https://github.com/mehrabfajar/FaultTrace/" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <img class="project-img" src="projects/IndustrialAIChallenge/Fedrigoni.avif" alt="Predictive Production Planning" />
-          <p class="project-num">03 - Industrial AI Challenge</p>
-          <h3 class="project-name">Predictive Production Planning for Manufacturing</h3>
-          <p class="project-desc">Leveraging predictive AI models and data analytics to forecast daily slitting output and optimise production management - improving operational efficiency and customer satisfaction.</p>
-          <div class="project-actions">
-            <a href="projects/IndustrialAIChallenge/" class="btn btn-ghost">Case Study →</a>
-            <a href="https://github.com/mehrabfajar" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-        </div>
+    </article>
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/faulttrace.jpg" alt="3D scene of a control cabinet with one faulty signal traced along a magenta cable" loading="lazy"></div>
+      <div class="body">
+        <p class="kind"><span>Fault diagnosis</span><time>Aug 2026</time></p>
+        <h3>FaultTrace</h3>
+        <p>A prototype that ranks likely causes of a machine fault from alarms, control logic and signals. Tested on six synthetic scenarios.</p>
+        <ul class="chips"><li>Python</li><li>PLC logic</li><li>Streamlit</li></ul>
+        <div class="go"><a href="projects/FaultTrace/">Case study<span class="sr"> for FaultTrace</span></a><a href="https://github.com/mehrabfajar/FaultTrace">Code<span class="sr"> for FaultTrace</span></a></div>
+      </div>
+    </article>
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/romberg.jpg" alt="Server room with the words High-Performance Computing" loading="lazy" style="object-position:left"></div>
+      <div class="body">
+        <p class="kind"><span>High-performance computing</span><time>Nov – Dec 2025</time></p>
+        <h3>Parallel Romberg integration</h3>
+        <p>Measures how much parallel computing speeds up numerical integration on a university cluster. The MPI version ran 31.77 times faster on 32 cores.</p>
+        <ul class="chips"><li>C</li><li>MPI</li><li>OpenMP</li></ul>
+        <div class="go"><a href="projects/romberg-hpc4ds/">Case study<span class="sr"> for Parallel Romberg integration</span></a><a href="https://github.com/lewisndambiri/romberg-hpc4ds">Code<span class="sr"> for Parallel Romberg integration</span></a></div>
+      </div>
+    </article>
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/foodtruck.jpg" alt="Opening slide of the Burrito Optimization Game by Gurobi, showing a city map" loading="lazy"></div>
+      <div class="body">
+        <p class="kind"><span>Optimisation</span><time>Apr – May 2025</time></p>
+        <h3>Food truck placement</h3>
+        <p>An optimisation model that chooses where to place food trucks to maximise profit, with and without capacity limits. Based on the Gurobi Burrito Game.</p>
+        <ul class="chips"><li>Python</li><li>PuLP</li><li>CBC</li></ul>
         
-        <div class="project-card reveal">
-          <img class="project-img" src="projects/SyncOra/home.png" alt="SyncOra" />
-          <p class="project-num">04 - Scheduling App</p>
-          <h3 class="project-name">SyncOra</h3>
-          <p class="project-desc">Find a time that works for everyone without the back-and-forth. Create an event, share a code, participants vote on availability, and the app highlights the best slot automatically.</p>
-          <div class="project-actions">
-            <a href="projects/SyncOra/" class="btn btn-ghost">Case Study →</a>
-            <a href="https://github.com/mehrabfajar/SyncOra/" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <img class="project-img" src="projects/UrbanPulse/urbanpulse.png" alt="UrbanPulse" />
-          <p class="project-num">05 - Service Design &amp; Engineering</p>
-          <h3 class="project-name">UrbanPulse: Event &amp; Logistics Planner</h3>
-          <p class="project-desc">A Telegram bot that streamlines event discovery and logistics planning - integrating Ticketmaster, OpenWeatherMap, and OpenRouteService for weather-aware transport optimisation.</p>
-          <div class="project-actions">
-            <a href="projects/UrbanPulse/" class="btn btn-ghost">Case Study →</a>
-            <a href="https://github.com/lewisndambiri/UrbanPulse" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <img class="project-img" src="projects/romberg-hpc4ds/hpc.jpg" alt="HPC Romberg" />
-          <p class="project-num">06 - High Performance Computing</p>
-          <h3 class="project-name">Parallel Romberg Integration: HPC Implementation</h3>
-          <p class="project-desc">Parallel numerical integration using Romberg's method on distributed HPC clusters - benchmarking MPI scaling efficiency across 128+ cores with strong and weak scaling analysis.</p>
-          <div class="project-actions">
-            <a href="projects/romberg-hpc4ds/" class="btn btn-ghost">Case Study →</a>
-            <a href="https://github.com/lewisndambiri/romberg-hpc4ds" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <img class="project-img" src="projects/ml-flower-classifier-app/home.jpg" alt="Flower Classification" />
-          <p class="project-num">07 - Computer Vision</p>
-          <h3 class="project-name">ML-Driven Android App for Flower Identification</h3>
-          <p class="project-desc">A machine learning-based Android application for real-time flower species identification from camera or gallery images - deployed on-device with a lightweight TensorFlow Lite model.</p>
-          <div class="project-actions">
-            <a href="projects/ml-flower-classifier-app/" class="btn btn-ghost">Case Study →</a>
-            <a href="https://github.com/mehrabfajar" class="btn btn-ghost" target="_blank">GitHub</a>
-          </div>
-        </div>
-
       </div>
-    </section>
-
-  </main>
-
-  <!-- ── TECH STACK ── -->
-  <section id="techstack" style="background:var(--bg-1);margin:0 -100vw;padding:7rem 100vw;">
-    <div style="max-width:1100px;margin:0 auto;">
-      <p class="section-label reveal">Tools &amp; Technologies</p>
-      <h2 class="section-heading reveal">Tech Stack</h2>
-      <p class="section-sub reveal">The tools I reach for when building intelligent, production-ready systems.</p>
-
-      <div class="stack-grid" >
-      
-        <div class="stack-category reveal">
-          <div class="stack-cat-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
-          </div>
-          <p class="stack-cat-name">Languages</p>
-          <div class="stack-pills">
-            <span class="stack-pill">Python</span>
-            <span class="stack-pill">Java</span>
-            <span class="stack-pill">C</span>
-            <span class="stack-pill">JavaScript</span>
-            <span class="stack-pill">MATLAB</span>
-            <span class="stack-pill">SQL</span>
-          </div>
-        </div>
-      
-        <div class="stack-category reveal">
-          <div class="stack-cat-icon">
-            <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-          </div>
-          <p class="stack-cat-name">AI / ML</p>
-          <div class="stack-pills">
-            <span class="stack-pill">TensorFlow</span>
-            <span class="stack-pill">PyTorch</span>
-            <span class="stack-pill">scikit-learn</span>
-            <span class="stack-pill">OpenCV</span>
-            <span class="stack-pill">YOLO</span>
-            <span class="stack-pill">Pandas</span>
-            <span class="stack-pill">NumPy</span>
-            <span class="stack-pill">Google Colab</span>
-            <span class="stack-pill">RAG</span>
-            <span class="stack-pill">LLMs</span>
-          </div>
-        </div>
-      
-        <div class="stack-category reveal">
-          <div class="stack-cat-icon">
-            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 11H4v-2h11v2zm5-4H4V9h16v2z"/></svg>
-          </div>
-          <p class="stack-cat-name">Web & Backend</p>
-          <div class="stack-pills">
-            <span class="stack-pill">Flask</span>
-            <span class="stack-pill">FastAPI</span>
-            <span class="stack-pill">REST APIs</span>
-            <span class="stack-pill">React</span>
-            <span class="stack-pill">PostgreSQL</span>
-            <span class="stack-pill">Docker</span>
-            <span class="stack-pill">Git</span>
-            <span class="stack-pill">Streamlit</span>
-          </div>
-        </div>
-      
-        <div class="stack-category reveal">
-          <div class="stack-cat-icon">
-            <svg viewBox="0 0 24 24"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
-          </div>
-          <p class="stack-cat-name">Data & Analytics</p>
-          <div class="stack-pills">
-            <span class="stack-pill">Power BI</span>
-            <span class="stack-pill">Excel</span>
-            <span class="stack-pill">Jupyter</span>
-            <span class="stack-pill">Matplotlib</span>
-            <span class="stack-pill">Optimization</span>
-            <span class="stack-pill">Simulation</span>
-          </div>
-        </div>
-      
-        <div class="stack-category reveal">
-          <div class="stack-cat-icon">
-            <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
-          </div>
-          <p class="stack-cat-name">Operations & Design</p>
-          <div class="stack-pills">
-            <span class="stack-pill">Agile / Scrum</span>
-            <span class="stack-pill">Lean</span>
-            <span class="stack-pill">Business Process Improvement</span>
-            <span class="stack-pill">Miro</span>
-            <span class="stack-pill">Figma</span>
-            <span class="stack-pill">Jira</span>
-          </div>
-        </div>
-      
+    </article>
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/urbanpulse.jpg" alt="UrbanPulse title image" loading="lazy"></div>
+      <div class="body">
+        <p class="kind"><span>Service design</span><time>Oct 2025 – Jan 2026</time></p>
+        <h3>UrbanPulse</h3>
+        <p>A Telegram bot that suggests events in a city and helps plan the trip, using live event, weather and route data.</p>
+        <ul class="chips"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>Docker</li></ul>
+        <div class="go"><a href="projects/UrbanPulse/">Case study<span class="sr"> for UrbanPulse</span></a><a href="https://github.com/lewisndambiri/UrbanPulse">Code<span class="sr"> for UrbanPulse</span></a></div>
       </div>
+    </article>
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/syncora.jpg" alt="Start screen of the SyncOra scheduling app" loading="lazy"></div>
+      <div class="body">
+        <p class="kind"><span>Hackathon</span><time>Apr 2026</time></p>
+        <h3>SyncOra</h3>
+        <p>A web app that helps a group find a time that suits everyone. People vote on slots and the app highlights the best one.</p>
+        <ul class="chips"><li>React</li><li>Flask</li><li>SQLite</li></ul>
+        <div class="go"><a href="projects/SyncOra/">Case study<span class="sr"> for SyncOra</span></a><a href="https://github.com/mehrabfajar/SyncOra">Code<span class="sr"> for SyncOra</span></a></div>
+      </div>
+    </article>
+    <article class="card project">
+      <div class="pic"><img src="assets/projects/flower.jpg" alt="Pink blossom with the title Machine Learning driven Android Application for Flower Identification" loading="lazy"></div>
+      <div class="body">
+        <p class="kind"><span>Machine learning</span><time>Jan – Aug 2022</time></p>
+        <h3>Flower identification app</h3>
+        <p>An Android app that recognises flower species from a photo. The model runs on the phone, without internet.</p>
+        <ul class="chips"><li>TensorFlow Lite</li><li>Android</li><li>Python</li></ul>
+        <div class="go"><a href="projects/ml-flower-classifier-app/">Case study<span class="sr"> for Flower identification app</span></a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <h2>What I bring</h2>
+  <div class="grid">
+    <article class="card skill"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="5" rx="1"/><rect x="14" y="15" width="7" height="5" rx="1"/><path d="M6.500 9v5.500a3 3 0 0 0 3 3H14M10 6.500h4.500a3 3 0 0 1 3 3V15"/></svg></span><h3>Improving operations</h3><ul class="chips"><li>Production management</li><li>Process mapping</li><li>BPMN</li><li>Lean</li><li>Discrete-event simulation</li><li>Mixed-integer programming</li><li>PuLP</li></ul></article>
+    <article class="card skill"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="7" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="12" cy="12" r="2.4"/><circle cx="19" cy="7" r="2"/><circle cx="19" cy="17" r="2"/><path d="m6.8 8 3.2 2.6M6.8 16l3.2-2.6M17.2 8 14 10.6m3.2 5.4L14 13.4"/></svg></span><h3>Turning data into decisions</h3><ul class="chips"><li>Computer vision</li><li>YOLO</li><li>OpenCV</li><li>TensorFlow</li><li>RAG</li><li>FAISS</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ul></article>
+    <article class="card skill"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16"/></svg></span><h3>Building software</h3><ul class="chips"><li>Python</li><li>C</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>FastAPI</li><li>Flask</li><li>React</li><li>Docker</li><li>Git</li><li>MPI</li><li>OpenMP</li></ul></article>
+    <article class="card skill"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-4 2.500-6 6-6s6 2 6 6M16 5.300a3 3 0 0 1 0 5.700m2 3.600c2 .8 3 2.600 3 5.400"/></svg></span><h3>Collaboration and languages</h3><ul class="chips"><li>Requirements</li><li>Planning</li><li>Team coordination</li><li>Client communication</li><li>Technical writing</li><li>Miro</li><li>English C1</li><li>Urdu C2</li><li>French A2</li><li>Italian A2</li></ul></article>
+  </div>
+</section>
+<section class="band" id="education">
+  <h2>Education</h2>
+  <div class="study">
+    <article class="card wide">
+      <header><img class="logo" src="assets/logos/eit-manufacturing.png" alt="EIT Manufacturing logo" width="56" height="56"><div><h3>Data Science &amp; AI for Competitive Manufacturing</h3><p>EIT Manufacturing Master School, double degree</p></div><time>2024 – 2026</time></header>
+      <p>A two-year programme in France and Italy that joins data science and AI with industrial engineering and innovation.</p>
+    </article>
+    <article class="card">
+      <header><img class="logo" src="assets/logos/centrale-nantes.png" alt="Centrale Nantes logo" width="56" height="56"><div><h3>Master’s in Industrial Engineering</h3><p>Centrale Nantes, France</p></div></header>
+      <p>Modelling, simulating and optimising production systems, together with project management and sustainable enterprise.</p>
+    </article>
+    <article class="card">
+      <header><img class="logo" src="assets/logos/unitrento.png" alt="University of Trento logo" width="56" height="56"><div><h3>Master’s in Computer Science</h3><p>University of Trento, Italy, 110/110</p></div></header>
+      <p>Applied AI, high-performance computing and service design, with innovation and entrepreneurship. Thesis in computer vision.</p>
+    </article>
+    <article class="card wide">
+      <header><img class="logo" src="assets/logos/ue.webp" alt="University of Education Lahore logo" width="56" height="56"><div><h3>BSc Information Technology</h3><p>University of Education Lahore, Multan Campus, Pakistan, CGPA 3.80/4</p></div><time>2018 – 2022</time></header>
+      <p>Software engineering, databases, web and mobile development, with data mining, ERP systems and IT project management.</p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="band" id="contact">
+  <div class="talk">
+    <div>
+      <h2>Let’s talk</h2>
+      <p>I’m open to work and research on AI for industrial machines and factory operations. Send me a short note and I’ll reply by email.</p>
+      <div class="links"><a class="button" href="https://www.linkedin.com/in/mehrabfajar/"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.500H3.400V21h3.100V8.500ZM5 3a1.800 1.800 0 1 0 0 3.600A1.800 1.800 0 0 0 5 3Zm16 10.800c0-3.800-2-5.600-4.800-5.600-2.200 0-3.200 1.200-3.700 2V8.500H9.400V21h3.100v-6.200c0-1.600.300-3.200 2.300-3.200s2 1.900 2 3.300V21H21v-7.200Z"/></svg>LinkedIn</a><a class="button" href="https://github.com/mehrabfajar"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></div>
     </div>
-  </section>
-
-  <!-- ── APPROACH / PROCESS RADIAL ── -->
-  <section id="philosophy">
-    <div class="philosophy-inner">
-      <p class="section-label reveal">How I Think</p>
-      <h2 class="section-heading reveal">My Approach</h2>
-      <p class="section-sub reveal">
-        From the first conversation to a working system - four principles that shape every project I take on.
-      </p>
-
-      <div class="process-radial-layout">
-
-        <!-- SVG WHEEL -->
-        <div class="process-wheel-wrap reveal">
-          <svg id="process-svg" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <radialGradient id="centerGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="rgba(199,21,133,0.25)"/>
-                <stop offset="100%" stop-color="rgba(199,21,133,0.04)"/>
-              </radialGradient>
-              <filter id="glow">
-                <feGaussianBlur stdDeviation="3" result="blur"/>
-                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-              </filter>
-            </defs>
-
-            <!-- outer grid ring -->
-            <circle cx="210" cy="210" r="180" fill="none" stroke="rgba(199,21,133,0.08)" stroke-width="1"/>
-            <circle cx="210" cy="210" r="140" fill="none" stroke="rgba(199,21,133,0.06)" stroke-width="1"/>
-            <circle cx="210" cy="210" r="100" fill="none" stroke="rgba(199,21,133,0.1)" stroke-width="1"/>
-
-            <!-- spokes -->
-            <line x1="210" y1="30"  x2="210" y2="390" stroke="rgba(199,21,133,0.07)" stroke-width="1"/>
-            <line x1="30"  y1="210" x2="390" y2="210" stroke="rgba(199,21,133,0.07)" stroke-width="1"/>
-            <line x1="83"  y1="83"  x2="337" y2="337" stroke="rgba(199,21,133,0.05)" stroke-width="1"/>
-            <line x1="337" y1="83"  x2="83"  y2="337" stroke="rgba(199,21,133,0.05)" stroke-width="1"/>
-
-            <!-- segment arcs (4 quadrants) -->
-            <!-- Q1: top-right -->
-            <path d="M210 210 L210 40 A170 170 0 0 1 380 210 Z"
-                  fill="rgba(199,21,133,0.07)" stroke="rgba(199,21,133,0.2)" stroke-width="1"
-                  class="wheel-seg" data-step="0"/>
-            <!-- Q2: bottom-right -->
-            <path d="M210 210 L380 210 A170 170 0 0 1 210 380 Z"
-                  fill="rgba(199,21,133,0.05)" stroke="rgba(199,21,133,0.15)" stroke-width="1"
-                  class="wheel-seg" data-step="1"/>
-            <!-- Q3: bottom-left -->
-            <path d="M210 210 L210 380 A170 170 0 0 1 40 210 Z"
-                  fill="rgba(199,21,133,0.07)" stroke="rgba(199,21,133,0.2)" stroke-width="1"
-                  class="wheel-seg" data-step="2"/>
-            <!-- Q4: top-left -->
-            <path d="M210 210 L40 210 A170 170 0 0 1 210 40 Z"
-                  fill="rgba(199,21,133,0.05)" stroke="rgba(199,21,133,0.15)" stroke-width="1"
-                  class="wheel-seg" data-step="3"/>
-
-            <!-- center circle -->
-            <circle cx="210" cy="210" r="72" fill="url(#centerGrad)" stroke="rgba(199,21,133,0.3)" stroke-width="1.5"/>
-            <circle cx="210" cy="210" r="68" fill="none" stroke="rgba(199,21,133,0.1)" stroke-width="1"/>
-
-            <!-- center text -->
-            <text x="210" y="204" text-anchor="middle" fill="#eaecf4" font-family="Inter,sans-serif" font-size="11" font-weight="700" letter-spacing="1">MY</text>
-            <text x="210" y="220" text-anchor="middle" fill="#c71585" font-family="Inter,sans-serif" font-size="11" font-weight="700" letter-spacing="1">PROCESS</text>
-
-            <!-- step number labels in segments -->
-            <text x="295" y="130" text-anchor="middle" fill="rgba(199,21,133,0.7)" font-family="JetBrains Mono,monospace" font-size="28" font-weight="700" class="wheel-num" data-step="0">01</text>
-            <text x="295" y="300" text-anchor="middle" fill="rgba(199,21,133,0.7)" font-family="JetBrains Mono,monospace" font-size="28" font-weight="700" class="wheel-num" data-step="1">02</text>
-            <text x="125" y="300" text-anchor="middle" fill="rgba(199,21,133,0.7)" font-family="JetBrains Mono,monospace" font-size="28" font-weight="700" class="wheel-num" data-step="2">03</text>
-            <text x="125" y="130" text-anchor="middle" fill="rgba(199,21,133,0.7)" font-family="JetBrains Mono,monospace" font-size="28" font-weight="700" class="wheel-num" data-step="3">04</text>
-
-            <!-- short labels in segments -->
-            <text x="295" y="148" text-anchor="middle" fill="rgba(234,236,244,0.5)" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.5">UNDERSTAND</text>
-            <text x="295" y="318" text-anchor="middle" fill="rgba(234,236,244,0.5)" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.5">PROTOTYPE</text>
-            <text x="125" y="318" text-anchor="middle" fill="rgba(234,236,244,0.5)" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.5">MEASURE</text>
-            <text x="125" y="148" text-anchor="middle" fill="rgba(234,236,244,0.5)" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.5">DELIVER</text>
-
-            <!-- node dots on ring -->
-            <circle cx="210" cy="40"  r="5" fill="var(--accent,#c71585)" filter="url(#glow)" class="wheel-dot" data-step="0"/>
-            <circle cx="380" cy="210" r="5" fill="var(--accent,#c71585)" filter="url(#glow)" class="wheel-dot" data-step="1"/>
-            <circle cx="210" cy="380" r="5" fill="var(--accent,#c71585)" filter="url(#glow)" class="wheel-dot" data-step="2"/>
-            <circle cx="40"  cy="210" r="5" fill="var(--accent,#c71585)" filter="url(#glow)" class="wheel-dot" data-step="3"/>
-
-            <!-- animated ring pulse -->
-            <circle cx="210" cy="210" r="170" fill="none" stroke="rgba(199,21,133,0.15)" stroke-width="1.5" stroke-dasharray="8 6">
-              <animateTransform attributeName="transform" type="rotate" from="0 210 210" to="360 210 210" dur="30s" repeatCount="indefinite"/>
-            </circle>
-          </svg>
-        </div>
-
-        <!-- STEP CARDS -->
-        <div class="process-steps-list">
-
-          <div class="process-step-item active reveal" data-step="0">
-            <div class="step-badge">01</div>
-            <div class="step-body">
-              <h3>Understand before you build</h3>
-              <p>Every system starts with clarity about the real outcome it needs to drive - stakeholder context, operational constraints, and clear success criteria come before any code.</p>
-            </div>
-          </div>
-
-          <div class="process-step-item reveal" data-step="1">
-            <div class="step-badge">02</div>
-            <div class="step-body">
-              <h3>Prototype fast, fail cheap</h3>
-              <p>A working baseline always beats a stalled ambitious design. I establish a simple, measurable solution early - a foundation to iterate from, not a target to eventually reach.</p>
-            </div>
-          </div>
-
-          <div class="process-step-item reveal" data-step="2">
-            <div class="step-badge">03</div>
-            <div class="step-body">
-              <h3>Measure what actually matters</h3>
-              <p>Evaluation is a first-class deliverable. I build frameworks that reflect real-world performance - not just holdout accuracy. If you can't measure the right thing, you can't improve it.</p>
-            </div>
-          </div>
-
-          <div class="process-step-item reveal" data-step="3">
-            <div class="step-badge">04</div>
-            <div class="step-body">
-              <h3>Deliver with transparency</h3>
-              <p>Technology creates value only when people trust it. I design systems where decisions are traceable and every stakeholder - technical or not - can engage with confidence.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <main>
-
-    <!-- ── EDUCATION ── -->
-    <section id="education">
-      <p class="section-label reveal">Background</p>
-      <h2 class="section-heading reveal">Education</h2>
-      <p class="section-sub reveal">Academic foundations across data science, AI, industrial engineering, and manufacturing innovation.</p>
-
-      <div class="edu-grid">
-
-        <div class="edu-card reveal">
-          <div class="edu-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
-          </div>
-          <p class="edu-degree">Data Science &amp; AI for Competitive Manufacturing</p>
-          <p class="edu-school">EIT Manufacturing Master School</p>
-          <p class="edu-year">2024 – 2026</p>
-          <p class="edu-desc">A double-degree programme integrating data science, AI, industrial engineering, and manufacturing innovation.</p>
-          <div class="edu-tags">
-            <span class="edu-tag">Data Science</span>
-            <span class="edu-tag">Manufacturing</span>
-            <span class="edu-tag">Entrepreneurship</span>
-          </div>
-        </div>
-
-        <div class="edu-card reveal">
-          <div class="edu-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
-          </div>
-          <p class="edu-degree">MSc. Computer Science</p>
-          <p class="edu-school">University of Trento, Italy</p>
-          <p class="edu-year">2025 – 2026</p>
-          <p class="edu-desc">HPC for data science, AI and innovation, service design, and ICT entrepreneurship.</p>
-          <div class="edu-tags">
-            <span class="edu-tag">AI</span>
-            <span class="edu-tag">Digitalization</span>
-            <span class="edu-tag">Innovation</span>
-          </div>
-        </div>
-
-        <div class="edu-card reveal">
-          <div class="edu-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
-          </div>
-          <p class="edu-degree">MSc. Industrial Engineering</p>
-          <p class="edu-school">Centrale Nantes, France</p>
-          <p class="edu-year">2024 – 2025</p>
-          <p class="edu-desc">Operations research, simulation, optimization, enterprise modeling, innovation engineering, and industrial project management..</p>
-          <div class="edu-tags">
-            <span class="edu-tag">Operations</span>
-            <span class="edu-tag">Lean</span>
-            <span class="edu-tag">Management</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <footer>
-      <div class="footer-row">
-        <p class="footer-tagline">
-          Open to job opportunities and projects where <strong>innovation, operations, and technology</strong> intersect.
-        </p>
-        <p class="footer-copy">
-          © 2026 Mehrab Fajar &nbsp;·&nbsp;
-          <a href="#hero">Back to top ↑</a>
-        </p>
-      </div>
-    </footer>
-
-  </main>
-
-  <script>
-    // ── TYPING EFFECT ──
-    const lines = ['AI & Data Science Engineer','Industrial Engineer','Technical Project Manager'];
-    let li=0,ci=0,deleting=false;
-    const el=document.getElementById('typed-text');
-    function type(){
-      const cur=lines[li];
-      if(!deleting){el.textContent=cur.slice(0,++ci);if(ci===cur.length){deleting=true;setTimeout(type,1800);return;}}
-      else{el.textContent=cur.slice(0,--ci);if(ci===0){deleting=false;li=(li+1)%lines.length;}}
-      setTimeout(type,deleting?45:80);
-    }
-    setTimeout(type,1200);
-
-    // ── SCROLL REVEAL ──
-    const reveals=document.querySelectorAll('.reveal');
-    const io=new IntersectionObserver(entries=>{
-      entries.forEach(e=>{
-        if(e.isIntersecting){
-          const siblings=[...e.target.parentElement.querySelectorAll('.reveal:not(.visible)')];
-          siblings.forEach((el,i)=>setTimeout(()=>el.classList.add('visible'),i*90));
-          io.unobserve(e.target);
-        }
-      });
-    },{threshold:0.08});
-    reveals.forEach(el=>io.observe(el));
-
-    // ── WHEEL INTERACTIVITY ──
-    const segs = document.querySelectorAll('.wheel-seg');
-    const nums = document.querySelectorAll('.wheel-num');
-    const steps = document.querySelectorAll('.process-step-item');
-
-    function activateStep(idx){
-      steps.forEach((s,i)=>{
-        s.classList.toggle('active', i===idx);
-      });
-      segs.forEach((s,i)=>{
-        s.style.fill = i===idx ? 'rgba(199,21,133,0.2)' : (i%2===0?'rgba(199,21,133,0.07)':'rgba(199,21,133,0.05)');
-      });
-    }
-
-    segs.forEach(seg=>{
-      seg.style.cursor='pointer';
-      seg.addEventListener('click',()=>activateStep(+seg.dataset.step));
-      seg.addEventListener('mouseenter',()=>{seg.style.fill='rgba(199,21,133,0.18)';});
-      seg.addEventListener('mouseleave',()=>{
-        const idx=[...steps].findIndex(s=>s.classList.contains('active'));
-        seg.style.fill = +seg.dataset.step===idx ? 'rgba(199,21,133,0.2)' : (+seg.dataset.step%2===0?'rgba(199,21,133,0.07)':'rgba(199,21,133,0.05)');
-      });
-    });
-
-    steps.forEach(step=>{
-      step.addEventListener('click',()=>activateStep(+step.dataset.step));
-    });
-  </script>
-
- <!-- ── FLOWCHART ── -->
-  
- <script type="module">
-        import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs";
-
-        mermaid.initialize({
-          startOnLoad: false,
-          theme: "dark",
-          securityLevel: "loose",
-          themeVariables: {
-            background: "transparent",
-            mainBkg: "#111827",
-            primaryColor: "#111827",
-            primaryTextColor: "#f7f8fb",
-            primaryBorderColor: "#40d6c2",
-            lineColor: "#6ea8ff",
-            secondaryColor: "#1f2937",
-            tertiaryColor: "#0c1017",
-            fontFamily: "Inter, system-ui, sans-serif"
-          }
-        });
-
-        document.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
-          const wrapper = document.createElement("div");
-          wrapper.className = "mermaid";
-          wrapper.textContent = code.textContent;
-          code.parentElement.replaceWith(wrapper);
-        });
-
-        await mermaid.run({
-          querySelector: ".mermaid"
-        });
-      </script>
+    <form class="card" id="form" action="" method="post">
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+      <label class="full">Message<textarea name="message" rows="5" maxlength="2000" required></textarea></label>
+      <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="full send"><button class="button main" type="submit">Send message</button><p id="status" role="status"></p></div>
+    </form>
+  </div>
+  <div class="end"><small>© 2026 Mehrab Fajar</small><a href="#top">Back to top</a></div>
+</footer>
+<script src="site.js"></script>
+<script src="main.js"></script>
 </body>
 </html>

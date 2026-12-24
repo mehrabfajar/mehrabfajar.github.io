@@ -209,13 +209,13 @@ User Profile         Events Adapter      Weather Adapter
 
 ## SOA Compliance
 
-✅ **Strict 4-Layer Architecture** - Clear separation of concerns  
-✅ **2 Process Orchestrators** - Distinct workflow management (2-student requirement)  
-✅ **REST Communication** - Standardized JSON interfaces  
-✅ **Service Independence** - Each service can run standalone  
-✅ **Containerization** - Docker deployment for all services  
-✅ **External Integration** - Real-world APIs (Ticketmaster, OpenWeather, OpenRouteService)  
-✅ **Data Persistence** - PostgreSQL with proper schema design
+- **Strict 4-Layer Architecture** - Clear separation of concerns  
+- **2 Process Orchestrators** - Distinct workflow management (2-student requirement)  
+- **REST Communication** - Standardized JSON interfaces  
+- **Service Independence** - Each service can run standalone  
+- **Containerization** - Docker deployment for all services  
+- **External Integration** - Real-world APIs (Ticketmaster, OpenWeather, OpenRouteService)  
+- **Data Persistence** - PostgreSQL with proper schema design
 
 ---
 

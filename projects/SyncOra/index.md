@@ -1,4 +1,4 @@
-# SyncOra 🗓️
+# SyncOra
 
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
@@ -90,7 +90,7 @@ syncora/
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/syncora.git
+git clone https://github.com/mehrabfajar/SyncOra.git
 cd syncora
 
 # Backend
@@ -109,7 +109,7 @@ npm run dev
 ### Windows
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/syncora.git
+git clone https://github.com/mehrabfajar/SyncOra.git
 cd syncora
 
 # Backend
@@ -168,8 +168,8 @@ Final Notes:
 
 **Mehrab Fajar**  
 
-- 🌐 Portfolio: [GitHub](https://mehrabfajar.github.io/)
-- 💻 GitHub Repository: [Project](https://github.com/mehrabfajar/SyncOra/)
+- Portfolio: [GitHub](https://mehrabfajar.github.io/)
+- GitHub Repository: [Project](https://github.com/mehrabfajar/SyncOra/)
 
 
 ## License

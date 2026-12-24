@@ -1,4 +1,4 @@
-# Industrial AI Challenge - Fedrigoni 
+# Industrial AI Challenge - Fedrigoni
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -8,7 +8,7 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
 
-![Fedrigoni Industrial AI Challenge preview](/projects/IndustrialAIChallenge/Fedrigoni.avif)
+![Fedrigoni Industrial AI Challenge preview](Fedrigoni.jpg)
 
 ## Context
 
@@ -60,16 +60,7 @@ This was important because industrial processes are rarely clean textbook datase
 Before modeling, we studied the production flow around the slitting operation. At a high level, the process can be described as:
 
 
-```mermaid
-flowchart LR
-    A[Customer Demand & Forecasts] --> B[Production Planning]
-    B --> C[Coating / Semi-Finished Rolls]
-    C --> D[Slitting]
-    D --> E[Quality Control]
-    E --> F[Packaging & Shipping]
-    D --> G[Capacity Signals]
-    G --> B
-```
+![Production flow from customer demand to shipping, with capacity signals from slitting feeding back into planning](process-flow.svg)
 
 The slitting area became the analytical focus because it is where product variety, setup requirements, machine constraints, and delivery pressure meet. From an industrial engineering perspective, this made it a capacity-planning problem as much as a machine-learning problem.
 
@@ -77,16 +68,7 @@ The slitting area became the analytical focus because it is where product variet
 
 We followed a CRISP-DM-inspired workflow, adapted to the rhythm of an industrial challenge:
 
-```mermaid
-flowchart TD
-    A[Business Understanding] --> B[Data Understanding]
-    B --> C[Data Preparation]
-    C --> D[Feature Engineering]
-    D --> E[Modeling]
-    E --> F[Evaluation]
-    F --> G[Operationalization Thinking]
-    G --> B
-```
+![Project workflow in seven steps, from business understanding to operationalization, repeating](workflow.svg)
 
 ### 1. Business Understanding
 
@@ -136,15 +118,7 @@ The project produced a predictive workflow for estimating daily slitting output 
 
 At a high level, the system can be summarized as:
 
-```mermaid
-flowchart LR
-    A[Production & Planning Data] --> B[Cleaning and Alignment]
-    B --> C[Daily Feature Table]
-    C --> D[Forecasting Models]
-    D --> E[Evaluation]
-    E --> F[Planner-Facing Output]
-    F --> G[Capacity Decisions]
-```
+![Predictive workflow from production data to capacity decisions](system-overview.svg)
 
 The intended use was not to replace planners. It was to give them an earlier signal: a structured forecast that could support workload balancing, delivery-date reliability, and proactive discussion around bottlenecks.
 
@@ -211,7 +185,7 @@ If developed further, the concept could evolve toward:
 ## Public References
 
 - [Industrial AI Challenge - Trentino Innovation](https://www.trentinoinnovation.eu/innova/strumenti-per-innovazione/ai-challenge/)
-- [Certificate of Attendance](/projects/IndustrialAIChallenge/certificate.jpg)
+- [Certificate of Attendance](certificate.jpg)
 
 ## Conclusion
 
