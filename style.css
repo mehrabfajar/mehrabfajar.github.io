@@ -8,7 +8,7 @@
   --soft: #a3a7bf;
   --accent: #b01275;
   --light: #d9559f;
-  --side: max(20px, calc((100vw - 1160px) / 2));
+  --side: max(clamp(20px, 4vw, 56px), calc((100vw - 1300px) / 2));
 }
 * { box-sizing: border-box; min-width: 0; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; background: var(--bg); }
@@ -75,7 +75,7 @@ svg.fill { fill: currentColor; stroke: none; }
 .hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: center; padding-block: clamp(32px, 4vw, 52px); }
 .eyebrow { color: var(--light); font-weight: 600; margin-bottom: 16px; }
 .lead { color: var(--soft); max-width: 32em; font-size: 16.5px; margin-top: 22px; }
-.open-to { display: flex; gap: 11px; margin-top: 26px; max-width: 34em; color: var(--soft); font-size: 14.5px; }
+.open-to { display: flex; gap: 11px; margin-top: 26px; max-width: 42em; text-wrap: balance; color: var(--soft); font-size: 14.5px; }
 .open-to::before { content: ''; flex: none; width: 8px; height: 8px; margin-top: .55em; border-radius: 50%; background: var(--light); box-shadow: 0 0 10px var(--light); animation: pulse 2s infinite; }
 @keyframes pulse { 50% { opacity: .25; } }
 
@@ -221,7 +221,7 @@ input:focus, textarea:focus { outline: 2px solid var(--light); outline-offset: 0
 .end small { font-size: inherit; }
 
 /* Case study pages */
-.case main { max-width: 940px; margin: auto; padding: 40px 20px 72px; }
+.case main { max-width: 1040px; margin: auto; padding: 40px 20px 72px; }
 .back { display: inline-block; color: var(--soft); font-weight: 500; text-underline-offset: 5px; text-decoration-color: var(--accent); margin-bottom: 26px; }
 .back:hover { color: var(--text); }
 .prose { overflow-wrap: break-word; color: #c9ccdd; }
