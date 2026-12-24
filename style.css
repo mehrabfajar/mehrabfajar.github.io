@@ -180,7 +180,7 @@ svg.fill { fill: currentColor; stroke: none; }
 .points a { color: var(--light); }
 
 /* Projects and skills */
-.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 36px; }
 .project { display: flex; flex-direction: column; overflow: hidden; }
 .pic { aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid var(--line); }
 .pic picture { display: contents; }
@@ -199,7 +199,7 @@ svg.fill { fill: currentColor; stroke: none; }
 .skill { padding: 24px 26px; display: grid; grid-template-columns: auto 1fr; gap: 0 14px; align-items: center; align-content: start; }
 .skill .chips { grid-column: 1 / -1; }
 /* Education */
-.study { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.study { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 36px; }
 .study .card { padding: 24px; }
 .study .wide { grid-column: 1 / -1; }
 .study time { margin-left: auto; color: var(--soft); font-size: 15.5px; white-space: nowrap; }
@@ -284,6 +284,7 @@ input:focus, textarea:focus { outline: 2px solid var(--light); outline-offset: 0
 }
 @media (max-width: 640px) {
   .grid { grid-template-columns: 1fr; }
+  .grid, .study { gap: 26px; }
   .study .card { grid-column: 1 / -1; }
   .facts, form { grid-template-columns: 1fr; }
   .scene svg { padding: 6px; }
