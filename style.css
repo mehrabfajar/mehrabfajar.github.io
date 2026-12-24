@@ -8,7 +8,7 @@
   --soft: #a3a7bf;
   --accent: #b01275;
   --light: #d9559f;
-  --side: max(clamp(20px, 4vw, 56px), calc((100vw - 1400px) / 2));
+  --side: max(clamp(20px, 4vw, 56px), calc((100vw - 1340px) / 2));
 }
 * { box-sizing: border-box; min-width: 0; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; background: var(--bg); }
@@ -264,7 +264,7 @@ input:focus, textarea:focus { outline: 2px solid var(--light); outline-offset: 0
 
 @media (min-width: 1240px) {
   .project { flex-direction: row; }
-  .pic { flex: 0 0 41%; aspect-ratio: auto; position: relative; border: 0; border-right: 1px solid var(--line); }
+  .pic { flex: 0 0 30%; aspect-ratio: auto; position: relative; border: 0; border-right: 1px solid var(--line); }
   .pic img { position: absolute; inset: 0; }
   .project .body { padding: 22px 24px; }
 }
